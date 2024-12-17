@@ -1,0 +1,9 @@
+objs/*.o
+*.o
+test.out
+a.out
+*.txt
+*.swp
+test_files/*
+gnlTester/*
+Makefile
